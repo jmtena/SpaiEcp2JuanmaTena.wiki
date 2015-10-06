@@ -4,4 +4,4 @@ Se pretende comparar dos usuarios según el orden alfabético de sus apellidos. 
 
 `public String lower(User user)`
 
-Se implementarán los tests correspondientes.
+Se implementará el test correspondiente.
