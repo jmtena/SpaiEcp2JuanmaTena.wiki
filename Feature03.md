@@ -4,6 +4,8 @@ Se construirá un método para implementar una abreviatura del nombre completo d
 
 Inicial del nombre + Apellido
 
-`public void abreviature()`
+Constará de una cabecera como la siguiente:
 
-Por ejemplo, si el nombre es "David Fernández Díaz", devolverá "D. Fernández Díaz".
+`public String abreviature()`
+
+Si, por ejemplo, el nombre es "David Fernández Díaz", el método debería devolver "D. Fernández Díaz".
