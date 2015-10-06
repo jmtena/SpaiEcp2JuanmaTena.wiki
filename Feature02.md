@@ -7,4 +7,4 @@ Se crearán métodos que permitan modificar las coordenadas de un punto de maner
 
 `public void setXY(int x, int y)`
 
-Se implementarán los correspondientes tests asociados
+Se implementará el test correspondiente.
