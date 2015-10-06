@@ -4,4 +4,4 @@ Se construirá una función que calcule y devuelva la media aritmética de los e
 
 `public double media()`
 
-Se implementarán los tests correspondientes
+Se implementará el test correspondiente.
