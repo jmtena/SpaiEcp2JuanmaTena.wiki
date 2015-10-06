@@ -5,4 +5,5 @@ Se construirá una función para la clase Fraction tal que, dada una fracción c
 `public int compare(Fraction f)`
 
 El resultado devuelto será -1, 0 ó 1 según la fracción objeto sea menor, igual o mayor a la dada.
-Se implementarán los tests correspondientes.
+
+Se implementará el test correspondiente.
