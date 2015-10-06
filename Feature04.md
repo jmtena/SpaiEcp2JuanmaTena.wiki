@@ -1,7 +1,7 @@
 # Clase User
 
-Se construirá un método que reciba como argumento un objeto de tipo usuario y éste devolverá el nombre completo del usuario cuyo apellido esté antes alfabéticamente.
+Se pretende comparar dos usuarios según el orden alfabético de sus apellidos. Se construirá un método que reciba como argumento un objeto de tipo usuario y devuelva el nombre completo de aquel cuyo apellido sea alfabéticamente anterior.
 
-`public String compare(User user)`
+`public String lower(User user)`
 
-Se implementarán los tests correspondientes
+Se implementarán los tests correspondientes.
