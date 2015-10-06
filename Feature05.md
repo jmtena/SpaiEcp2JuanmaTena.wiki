@@ -4,4 +4,4 @@ Se construirá un método que devuelva el valor correspondiente a la diferencia 
 
 `public double amplitud()`
 
-Se implementarán los tests correspondientes
+Se implementará el test correspondiente.
